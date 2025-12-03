@@ -1,0 +1,499 @@
+
+
+.flex {
+    display: flex;
+}
+
+.transition {
+    transition: 0.4s;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.h-full {
+    height: 100vh;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.border-1 {
+    border: 1px solid #e8e8e8;
+}
+
+.container {
+    max-width: 1140px;
+    width: 90%;
+    margin: auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-30 {
+    margin-top: 50px;
+}
+
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.mb-8 {
+    margin-bottom: 8rem;
+}
+
+/* xs */
+@media screen and (max-width:576px) {
+    .container {
+        margin: auto;
+    }
+
+    .col-1 {
+        width: calc(100%/12*1);
+    }
+
+    .col-2 {
+        width: calc(100%/12*2);
+    }
+
+    .col-3 {
+        width: calc(100%/12*3);
+    }
+
+    .col-4 {
+        width: calc(100%/12*4);
+    }
+
+    .col-5 {
+        width: calc(100%/12*5);
+    }
+
+    .col-6 {
+        width: calc(100%/12*6);
+    }
+
+    .col-7 {
+        width: calc(100%/12*7);
+    }
+
+    .col-8 {
+        width: calc(100%/12*8);
+    }
+
+    .col-9 {
+        width: calc(100%/12*9);
+    }
+
+    .col-10 {
+        width: calc(100%/12*10);
+    }
+
+    .col-11 {
+        width: calc(100%/12*11);
+    }
+
+    .col-12 {
+        width: 100%;
+    }
+}
+
+/* sm */
+@media screen and (min-width:576px) {
+    .container {
+        max-width: 540px;
+        margin: auto;
+    }
+
+    .col-sm-1 {
+        width: calc(100%/12*1);
+    }
+
+    .col-sm-2 {
+        width: calc(100%/12*2);
+    }
+
+    .col-sm-3 {
+        width: calc(100%/12*3);
+    }
+
+    .col-sm-4 {
+        width: calc(100%/12*4);
+    }
+
+    .col-sm-5 {
+        width: calc(100%/12*5);
+    }
+
+    .col-sm-6 {
+        width: calc(100%/12*6);
+    }
+
+    .col-sm-7 {
+        width: calc(100%/12*7);
+    }
+
+    .col-sm-8 {
+        width: calc(100%/12*8);
+    }
+
+    .col-sm-9 {
+        width: calc(100%/12*9);
+    }
+
+    .col-sm-10 {
+        width: calc(100%/12*10);
+    }
+
+    .col-sm-11 {
+        width: calc(100%/12*11);
+    }
+
+    .col-sm-12 {
+        width: 100%;
+    }
+}
+
+/* md */
+@media screen and (min-width:768px) {
+    .container {
+        max-width: 720px;
+        margin: auto;
+    }
+
+    .col-md-1 {
+        width: calc(100%/12*1);
+    }
+
+    .col-md-2 {
+        width: calc(100%/12*2);
+    }
+
+    .col-md-3 {
+        width: calc(100%/12*3);
+    }
+
+    .col-md-4 {
+        width: calc(100%/12*4);
+    }
+
+    .col-md-5 {
+        width: calc(100%/12*5);
+    }
+
+    .col-md-6 {
+        width: calc(100%/12*6);
+    }
+
+    .col-md-7 {
+        width: calc(100%/12*7);
+    }
+
+    .col-md-8 {
+        width: calc(100%/12*8);
+    }
+
+    .col-md-9 {
+        width: calc(100%/12*9);
+    }
+
+    .col-md-10 {
+        width: calc(100%/12*10);
+    }
+
+    .col-md-11 {
+        width: calc(100%/12*11);
+    }
+
+    .col-md-12 {
+        width: 100%;
+    }
+}
+
+/* lg */
+@media screen and (min-width:992px) {
+    .container {
+        max-width: 960px;
+        margin: auto;
+    }
+
+    .col-lg-1 {
+        width: calc(100%/12*1);
+    }
+
+    .col-lg-2 {
+        width: calc(100%/12*2);
+    }
+
+    .col-lg-3 {
+        width: calc(100%/12*3);
+    }
+
+    .col-lg-4 {
+        width: calc(100%/12*4);
+    }
+
+    .col-lg-5 {
+        width: calc(100%/12*5);
+    }
+
+    .col-lg-6 {
+        width: calc(100%/12*6);
+    }
+
+    .col-lg-7 {
+        width: calc(100%/12*7);
+    }
+
+    .col-lg-8 {
+        width: calc(100%/12*8);
+    }
+
+    .col-lg-9 {
+        width: calc(100%/12*9);
+    }
+
+    .col-lg-10 {
+        width: calc(100%/12*10);
+    }
+
+    .col-lg-11 {
+        width: calc(100%/12*11);
+    }
+
+    .col-lg-12 {
+        width: 100%;
+    }
+}
+
+/* xl */
+@media screen and (min-width:1200px) {
+    .container {
+        max-width: 1140px;
+        margin: auto;
+    }
+
+    .col-xl-1 {
+        width: calc(100%/12*1);
+    }
+
+    .col-xl-2 {
+        width: calc(100%/12*2);
+    }
+
+    .col-xl-3 {
+        width: calc(100%/12*3);
+    }
+
+    .col-xl-4 {
+        width: calc(100%/12*4);
+    }
+
+    .col-xl-5 {
+        width: calc(100%/12*5);
+    }
+
+    .col-xl-6 {
+        width: calc(100%/12*6);
+    }
+
+    .col-xl-7 {
+        width: calc(100%/12*7);
+    }
+
+    .col-xl-8 {
+        width: calc(100%/12*8);
+    }
+
+    .col-xl-9 {
+        width: calc(100%/12*9);
+    }
+
+    .col-xl-10 {
+        width: calc(100%/12*10);
+    }
+
+    .col-xl-11 {
+        width: calc(100%/12*11);
+    }
+
+    .col-xl-12 {
+        width: 100%;
+    }
+}
+
+
+
+/* width */
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+
+
+input[type="range"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 100%;
+    background-color: transparent;
+
+    &:focus {
+        outline-color: #f8b195;
+    }
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 3px;
+    background: rgb(246, 114, 128);
+    background: -webkit-linear-gradient(left,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    background: linear-gradient(to right,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#f67280",
+            endColorstr="#355c7d",
+            GradientType=1);
+}
+
+input[type="range"]::-moz-range-track {
+    -moz-appearance: none;
+    appearance: none;
+    height: 3px;
+    background: rgb(246, 114, 128);
+    background: -moz-linear-gradient(left,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    background: linear-gradient(to right,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#f67280",
+            endColorstr="#355c7d",
+            GradientType=1);
+}
+
+input[type="range"]::-ms-track {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    height: 3px;
+    background: rgb(246, 114, 128);
+    background: -moz-linear-gradient(left,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    background: -webkit-linear-gradient(left,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    background: linear-gradient(to right,
+            rgba(246, 114, 128, 1) 0%,
+            rgba(192, 108, 132, 1) 50%,
+            rgba(53, 92, 125, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#f67280",
+            endColorstr="#355c7d",
+            GradientType=1);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    border: 2px solid #f8b195;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    position: relative;
+    bottom: 8px;
+    background: #222 url("http://codemenatalie.com/wp-content/uploads/2019/09/slider-thumb.png") center no-repeat;
+    background-size: 50%;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.4);
+    cursor: grab;
+
+    &:active {
+        cursor: grabbing;
+    }
+}
+
+
+input[type="range"]::-moz-range-thumb {
+    -moz-appearance: none;
+    appearance: none;
+    border: 2px solid #f8b195;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    position: relative;
+    bottom: 8px;
+    background: #222 url("http://codemenatalie.com/wp-content/uploads/2019/09/slider-thumb.png") center no-repeat;
+    background-size: 50%;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.4);
+    cursor: grab;
+
+    &:active {
+        cursor: grabbing;
+    }
+}
+
+input[type="range"]::-ms-thumb {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border: 2px solid #f8b195;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    position: relative;
+    bottom: 8px;
+    background: #222 url("http://codemenatalie.com/wp-content/uploads/2019/09/slider-thumb.png") center no-repeat;
+    background-size: 50%;
+    box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.4);
+    cursor: grab;
+
+    &:active {
+        cursor: grabbing;
+    }
+}
